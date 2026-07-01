@@ -2,15 +2,19 @@ import * as d3 from "d3";
 import "./style.css";
 
 /**
- * Arquivos esperados em /public:
- *  - /data/macro_views_wide.csv
- *  - /data/seeds/<MACRO>.csv        (Top-15 seeds por dia do macro)
- *  - /data/seed_pages/<MACRO>.csv   (Top-5 páginas por dia+seed para tooltip)
+ * Arquivos esperados em dashboard/public/data:
+ *  - data/macro_views_wide.csv
+ *  - data/seeds/<MACRO>.csv        (Top-15 seeds por dia do macro)
+ *  - data/seed_pages/<MACRO>.csv   (Top-5 páginas por dia+seed para tooltip)
+ *
+ * import.meta.env.BASE_URL permite funcionar tanto localmente quanto no GitHub Pages.
  */
 
-const DATA_WIDE_URL = "/data/macro_views_wide.csv";
-const SEEDS_DIR = "/data/seeds";
-const SEED_PAGES_DIR = "/data/seed_pages";
+const DATA_BASE = `${import.meta.env.BASE_URL}data`;
+
+const DATA_WIDE_URL = `${DATA_BASE}/macro_views_wide.csv`;
+const SEEDS_DIR = `${DATA_BASE}/seeds`;
+const SEED_PAGES_DIR = `${DATA_BASE}/seed_pages`;
 
 const parseDate = d3.timeParse("%Y-%m-%d");
 const fmtDate = d3.timeFormat("%Y-%m-%d");
