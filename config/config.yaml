@@ -1,0 +1,20 @@
+project: "en.wikipedia"
+pageviews:
+  agent: "user"   # usa arquivos -user.bz2
+  start_date: "2025-10-28"
+  end_date: "2025-12-31"
+
+# Snapshot de estrutura (categorias):
+snapshot:
+  dump_date: "latest"   # ou "AAAAMMDD"
+  wiki: "enwiki"
+
+# Profundidade de rollup (subcategoria -> pai)
+hierarchy:
+  depth: 1
+
+paths:
+  raw: "data/raw"
+  wikidumps: "data/raw/wikidumps"
+  intermediate: "data/intermediate"
+  processed: "data/processed"

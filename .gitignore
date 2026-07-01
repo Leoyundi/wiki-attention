@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Large/generated data
+data/raw/
+data/intermediate/
+data/processed/
+*.duckdb
+*.duckdb.tmp/
+*.parquet
+
+# Node / Vite
+dashboard/node_modules/
+dashboard/dist/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
